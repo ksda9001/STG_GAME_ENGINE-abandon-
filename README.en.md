@@ -4,6 +4,13 @@
 
 An early data-driven shoot-'em-up (STG / danmaku) authoring-engine prototype and visual studio, rather than a finished game. The repository name marks it as abandoned; treat it as an archived prototype, not an actively maintained release. [DEVELOPMENT.md](DEVELOPMENT.md) describes the design goals, not verified performance, final platform support, or shipping deliverables.
 
+
+## Try the prototype before extending it
+
+After the local Vite server starts, open the printed URL. The editor initially loads the demonstration project. Use **Load demo** (载入演示) to restore it, select an attack phase in the left panel, and choose the Emitters inspector. Edit one emitter's spread or speed and inspect the live viewport; the stage configuration changes in memory. Use **Open JSON** (打开 JSON) only for a compatible saved configuration from a trusted source. The import expects project dimensions and a phases list.
+
+The top-bar export dialog belongs to this early prototype; do not assume it produces a release-ready executable or all proposed platform targets. Keep a separate copy of your data before experimenting with Empty project or replacing the demo. If development fails, check the actual Vite/Node toolchain in the manifest; the Design document is a roadmap, not evidence that every feature shipped.
+
 ## Project layout
 
 - React, TypeScript and Vite frontend; `src/App.tsx` wires the editor and preview.
